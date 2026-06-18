@@ -1,0 +1,10 @@
+# Requirements for the Few-Shot Histopathology Streamlit app
+# Note: For GPU-enabled PyTorch, install the appropriate wheel from pytorch.org
+streamlit
+torch
+torchvision
+numpy
+pillow
+matplotlib
+plotly
+scikit-learn
